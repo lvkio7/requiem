@@ -54,4 +54,4 @@ def banner():
 """ + W)
     print(GR + "  " + "-" * 58 + W)
     print(GR + "  > " + R + "there's a message in every silence" + W)
-    print(GR + "  > recon framework // use com autorizacao\n" + W)
+    print(GR + "  > recon framework // use com autorizacao  ·  " + R + "by lvkio" + W + "\n")
