@@ -1,14 +1,10 @@
 # requ1em // recon framework
 
-```
- ██████╗ ███████╗ ██████╗ ██╗   ██╗ ██╗███████╗███╗   ███╗
- ██╔══██╗██╔════╝██╔═══██╗██║   ██║ ██║██╔════╝████╗ ████║
- ██████╔╝█████╗  ██║   ██║██║   ██║ ██║█████╗  ██╔████╔██║
- ██╔══██╗██╔══╝  ██║▄▄ ██║██║   ██║ ██║██╔══╝  ██║╚██╔╝██║
- ██║  ██║███████╗╚██████╔╝╚██████╔╝ ██║███████╗██║ ╚═╝ ██║
- ╚═╝  ╚═╝╚══════╝ ╚══▀▀═╝  ╚═════╝  ╚═╝╚══════╝╚═╝     ╚═╝
-        > there's a message in every silence
-```
+![Python](https://img.shields.io/badge/Python-3.8+-3776AB?logo=python&logoColor=white) ![Dependências](https://img.shields.io/badge/depend%C3%AAncias-0-success) ![Uso](https://img.shields.io/badge/uso-educacional-red)
+
+![requiem](preview.png)
+
+> there's a message in every silence
 
 Framework de terminal em Python para **reconhecimento (recon) e análise
 defensiva**. Reúne em um só menu as ferramentas básicas que um analista de
@@ -33,7 +29,7 @@ Dieckmann" — e art. 154-A do Código Penal). Você é o único responsável pe
 Clone o repositório:
 
 ```bash
-git clone https://github.com/SEU_USUARIO/requiem.git
+git clone https://github.com/lvkio7/requiem.git
 cd requiem
 ```
 
@@ -108,3 +104,7 @@ no dicionário `MODULOS` dentro de `requiem.py`.
 ---
 
 Feito para estudo. Use com responsabilidade.
+
+---
+
+Feito por **Caio Santos** · [GitHub @lvkio7](https://github.com/lvkio7) · veja também o [lockout](https://github.com/lvkio7/lockout), detector de brute force em logs SSH.
