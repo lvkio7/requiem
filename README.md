@@ -2,7 +2,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.8+-3776AB?logo=python&logoColor=white) ![Dependências](https://img.shields.io/badge/depend%C3%AAncias-0-success) ![Uso](https://img.shields.io/badge/uso-educacional-red)
 
-![requiem](preview.png)
+![requ1em](preview.png)
 
 > there's a message in every silence
 
