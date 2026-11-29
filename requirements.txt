@@ -1,0 +1,7 @@
+# requ1em roda 100% com a biblioteca padrao do Python 3.8+.
+# Nenhuma dependencia externa obrigatoria.
+#
+# Melhorias futuras (opcionais) poderiam usar:
+# python-nmap   # scanner de portas mais completo
+# dnspython     # consultas DNS avancadas (MX, TXT, etc.)
+# requests      # cliente HTTP mais pratico que urllib

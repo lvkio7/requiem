@@ -1,0 +1,110 @@
+# requ1em // recon framework
+
+```
+ ██████╗ ███████╗ ██████╗ ██╗   ██╗ ██╗███████╗███╗   ███╗
+ ██╔══██╗██╔════╝██╔═══██╗██║   ██║ ██║██╔════╝████╗ ████║
+ ██████╔╝█████╗  ██║   ██║██║   ██║ ██║█████╗  ██╔████╔██║
+ ██╔══██╗██╔══╝  ██║▄▄ ██║██║   ██║ ██║██╔══╝  ██║╚██╔╝██║
+ ██║  ██║███████╗╚██████╔╝╚██████╔╝ ██║███████╗██║ ╚═╝ ██║
+ ╚═╝  ╚═╝╚══════╝ ╚══▀▀═╝  ╚═════╝  ╚═╝╚══════╝╚═╝     ╚═╝
+        > there's a message in every silence
+```
+
+Framework de terminal em Python para **reconhecimento (recon) e análise
+defensiva**. Reúne em um só menu as ferramentas básicas que um analista de
+segurança usa no dia a dia: resolução de DNS, scan de portas, inspeção de
+certificados, geração de hashes, análise de arquivos e mais.
+
+Projeto de estudo desenvolvido durante o curso de Cyber Security.
+
+---
+
+## Aviso legal
+
+Este software é para fins **educacionais** e para uso em **sistemas próprios**
+ou com **autorização por escrito** do dono do alvo. Usar as ferramentas contra
+sistemas de terceiros sem permissão é crime (Lei 12.737/2012 — "Lei Carolina
+Dieckmann" — e art. 154-A do Código Penal). Você é o único responsável pelo uso.
+
+---
+
+## Instalação
+
+Clone o repositório:
+
+```bash
+git clone https://github.com/SEU_USUARIO/requiem.git
+cd requiem
+```
+
+Não há dependências externas obrigatórias — tudo roda com a biblioteca padrão
+do Python 3. Basta ter o Python 3.8 ou superior instalado.
+
+## Uso
+
+```bash
+python3 requiem.py
+```
+
+Digite o número do módulo desejado e siga as instruções na tela.
+
+---
+
+## Módulos
+
+| #  | Módulo            | O que faz                                              |
+|----|-------------------|--------------------------------------------------------|
+| 1  | Web Scanner       | Status HTTP e checagem de headers de segurança         |
+| 2  | Domain / DNS      | Registros A e resolução reversa (PTR)                  |
+| 3  | IP Lookup         | Geolocalização e provedor de um IP/domínio             |
+| 4  | Subdomain Finder  | Descobre subdomínios comuns por resolução DNS          |
+| 5  | Whois Lookup      | Dados de registro do domínio (protocolo WHOIS)         |
+| 6  | SSL Inspector     | Detalhes do certificado TLS e dias até expirar         |
+| 7  | Port Scanner      | Testa portas TCP comuns no alvo                        |
+| 8  | Hash Toolkit      | Gera MD5/SHA1/SHA256/SHA512 e identifica o tipo        |
+| 9  | Encoder / Decoder | base64, hex, URL e ROT13                               |
+| 10 | File Scanner      | Hash, tamanho e entropia de Shannon de um arquivo      |
+| 11 | Password Tools    | Gera senha forte e mede a força de uma senha           |
+| 12 | Rename            | Renomeia arquivos de uma pasta em lote                 |
+
+---
+
+## Estrutura do projeto
+
+```
+requiem/
+├── requiem.py            # ponto de entrada: banner, menu e dispatch
+├── modulos/
+│   ├── cores.py          # cores ANSI, banner e utilitários
+│   ├── web_scanner.py
+│   ├── dns_lookup.py
+│   ├── ip_lookup.py
+│   ├── subdomain.py
+│   ├── whois_tool.py
+│   ├── ssl_inspector.py
+│   ├── port_scanner.py
+│   ├── hash_toolkit.py
+│   ├── encoder.py
+│   ├── file_scanner.py
+│   ├── password_tools.py
+│   └── rename.py
+├── requirements.txt
+└── README.md
+```
+
+Cada módulo expõe uma função `run()` e é totalmente independente, o que facilita
+adicionar novos: crie o arquivo em `modulos/`, com uma função `run()`, e registre
+no dicionário `MODULOS` dentro de `requiem.py`.
+
+---
+
+## Roadmap (ideias)
+
+- [ ] Banner grabber (identificar serviço/versão nas portas abertas)
+- [ ] Scan de range de portas configurável
+- [ ] Exportar resultados em `.txt` / `.json`
+- [ ] Wordlist externa para o Subdomain Finder
+
+---
+
+Feito para estudo. Use com responsabilidade.
