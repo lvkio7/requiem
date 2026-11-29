@@ -26,21 +26,37 @@ Dieckmann" — e art. 154-A do Código Penal). Você é o único responsável pe
 
 ## Instalação
 
-Clone o repositório:
+### Opção 1: instalar como comando (recomendado)
+
+```bash
+pipx install git+https://github.com/lvkio7/requiem.git
+```
+
+Pronto: o comando passa a funcionar em **qualquer pasta**:
+
+```bash
+requiem      # ou requ1em
+```
+
+> **Não tem o pipx?** Instale uma vez só:
+> - Linux / Mac: `python3 -m pip install --user pipx` e depois `python3 -m pipx ensurepath`
+> - Windows: `py -m pip install --user pipx` e depois `py -m pipx ensurepath`
+>
+> Feche e abra o terminal de novo para o comando começar a funcionar.
+
+Atualizar para a versão mais nova: `pipx upgrade requ1em` · Remover: `pipx uninstall requ1em`
+
+### Opção 2: clonar e rodar direto
 
 ```bash
 git clone https://github.com/lvkio7/requiem.git
 cd requiem
-```
-
-Não há dependências externas obrigatórias — tudo roda com a biblioteca padrão
-do Python 3. Basta ter o Python 3.8 ou superior instalado.
-
-## Uso
-
-```bash
 python3 requiem.py
 ```
+
+Não há dependências externas: tudo roda com a biblioteca padrão do Python 3.8+.
+
+## Uso
 
 Digite o número do módulo desejado e siga as instruções na tela.
 

@@ -9,3 +9,5 @@ venv/
 resultados/
 *.txt
 !requirements.txt
+build/
+*.egg-info/

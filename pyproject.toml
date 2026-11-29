@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "requ1em"
+version = "1.0.0"
+description = "requ1em // recon framework de terminal (uso educacional)"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [{ name = "Caio Santos (lvkio)" }]
+
+[project.urls]
+Homepage = "https://github.com/lvkio7/requiem"
+
+[project.scripts]
+requiem = "requiem:main"
+requ1em = "requiem:main"
+
+[tool.setuptools]
+py-modules = ["requiem"]
+packages = ["modulos"]

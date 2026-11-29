@@ -64,8 +64,12 @@ def menu():
             input(R + "Opcao invalida. [Enter]" + W)
 
 
-if __name__ == "__main__":
+def main():
     try:
         menu()
     except KeyboardInterrupt:
         print("\nInterrompido.")
+
+
+if __name__ == "__main__":
+    main()
